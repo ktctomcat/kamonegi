@@ -33,6 +33,10 @@
         gtag('js', new Date());
         gtag('config', 'G-QDGV6SKH6H');
     </script>
+
+    <!-- model-viewer（3Dモデル表示）読み込み -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.3.0/model-viewer.min.js">
+    </script>
 </head>
 
 <body>
@@ -59,27 +63,34 @@
 
         <h1>展示室</h1>
         <p>展示室では、カモねぎくんや潟東地域に関連するロゴ・イラスト・デザイン素材を公開しています。商用利用可能な画像をダウンロードできます。</p>
+        <p>
+            令和８年、カモねぎくんに仲間が増えました！
+            NAGANEGI・YAKINEGI・SUKEBONEGIの3人組です。カモねぎくんと一緒に、潟東地域を盛り上げていきます。<br>
+            詳細は<a href="#negi-trio">こちら</a>をご覧ください。
+        </p>
+
+        <figure>
+            <img src="./assets/images/negi-trio/negi-trio.svg" alt="" loading="lazy" decoding="async">
+        </figure>
+
         <p>また、TomoDesign Worksでは、気が向いた時に描いている似顔絵やその他のデザイン作品も掲載しています。</p>
         <ul>
             <li><a href="tdw.html">TomoDesign Worksへ</a></li>
         </ul>
 
-        <figure>
-            <img src="./assets/images/negi-3/negi-3.svg" alt="" loading="lazy" decoding="async">
-        </figure>
-
-
         <h2>カモねぎくん</h2>
         <p>
-            かもん！カモねぎまつりの第1回開催は1996年です。カモねぎくんも同じ年に作りました。<br>
+            かもん！カモねぎまつりの第1回開催は1996年です。カモねぎくんも同じ年に作りました。
             正直なところ、遊び半分で作ったもので、大したデザインではありません。<br>
-            誕生から約30年が経ち、地域のシンボルキャラクターとして定着してきたように感じます。
+            しかし、誕生から約30年が経ち、地域のシンボルキャラクターとして定着してきたように感じます。
         </p>
 
         <h3>カモねぎくん基本デザイン</h3>
         <p>
             当初のデザインは頭部が緑色で、体は茶色のグラデーションでした。
-            近年のチラシでもこのデザインが使われているようです。
+            その後、マガモのオスの首に白い輪があることを知り、デザインにも取り入れ、
+            さらにくちばしも黄色にしてました。<br>
+            本来、マガモは羽と体の色が異なりますが、デザインが複雑になりすぎないよう省略しています。
         </p>
         <figure class="row">
             <img src="./assets/images/kamonegi-kun/kamonegi-kun-rev305-color.svg" alt="カモねぎくんの画像(カラー)" loading="lazy"
@@ -87,11 +98,6 @@
             <img src="./assets/images/kamonegi-kun/kamonegi-kun-rev305-mono.svg" alt="カモねぎくんの画像(白黒)" loading="lazy"
                 decoding="async">
         </figure>
-        <p>
-            その後、マガモのオスの首に白い輪があることを知り、デザインにも取り入れました。<br>
-            最新のデザインでは、さらにくちばしを黄色にしてあります。
-            本来、マガモは羽と体の色が異なりますが、デザインが複雑になりすぎないよう省略しています。
-        </p>
         <dl>
             <dt>カラー</dt>
             <dd>
@@ -138,7 +144,6 @@
         <model-viewer src="./assets/models/chikako/chikako-00-Female-Standing-Pose-1-fixed.glb" autoplay
             animation-name="mixamo.com" camera-controls auto-rotate>
         </model-viewer>
-        <p>実際にカモねぎくんパーカーを作ってみました。</p>
         <figure class="row">
             <img src="./assets/images/kamonegi-kun-parka/photo-parka2025-002.jpg" alt="">
             <img src="./assets/images/kamonegi-kun-parka/photo-parka2025-001.jpg" alt="">
@@ -152,7 +157,7 @@
         <h3>カモねぎくん塗り絵</h3>
         <p>
             この塗り絵に関しては、元データが紛失しています。
-            PDFが残っていたのですが、よく見ると影が出ているので、紙をスキャンしたものだと思います。
+            紙をスキャンしたPDFを公開していますので、印刷して塗り絵としてお楽しみください。
         </p>
         <figure>
             <img src="./assets/images/kamonegi-kun/kamonegi-kun-nurie.jpg" alt="カモねぎくん塗り絵">
@@ -167,6 +172,9 @@
             </dd>
         </dl>
 
+
+
+        <!--
         <h3>カモねぎくんまつりロゴ</h3>
         <p>
             カモねぎくんを使ったまつりロゴです。<br>
@@ -202,23 +210,52 @@
                 </ul>
             </dd>
         </dl>
+        -->
 
-        <h2>NAGANEGI・YAKINEGI・SUKEBONEGI</h2>
+        <h2 id="negi-trio">NAGANEGI・YAKINEGI・SUKEBONEGI</h2>
         <p>
-            NAGANEGI・YAKINEGI・SUKEBONEGIの説明
+            潟東小学校では毎年、3年生が総合学習で長ねぎを育てながら、「カモ猟」や「かもん！カモねぎまつり」の歴史を知り、地域の魅力を発信することを学んでいます。<br>
+            <strong>NAGANEGI・YAKINEGI・SUKEBONEGI</strong>は、令和8年度の3年生のみなさんが学習を通して自ら考え出したキャラクターです。
         </p>
         <figure class="row-top">
-            <img src="./assets/images/negi-3/negi-3-sq.png" alt="" loading="lazy" decoding="async">
-            <img src="./assets/images/negi-3/naganegi.png" alt="" loading="lazy" decoding="async">
+            <img src="./assets/images/negi-trio/negi-trio-sq.jpg" alt="" loading="lazy" decoding="async">
+            <img src="./assets/images/negi-trio/naganegi.jpg" alt="" loading="lazy" decoding="async">
         </figure>
         <figure class="row-bottom">
-            <img src="./assets/images/negi-3/yakinegi.png" alt="" loading="lazy" decoding="async">
-            <img src="./assets/images/negi-3/sukebonegi.png" alt="" loading="lazy" decoding="async">
+            <img src="./assets/images/negi-trio/yakinegi.jpg" alt="" loading="lazy" decoding="async">
+            <img src="./assets/images/negi-trio/sukebonegi.jpg" alt="" loading="lazy" decoding="async">
         </figure>
-        <p>
-            NAGANEGI・YAKINEGI・SUKEBONEGIの説明
-        </p>
 
+        <dl>
+            <dt>三人組</dt>
+            <dd>
+                <ul class="inline">
+                    <li><a href="./assets/images/negi-trio/negi-trio-sq.jpg">JPEG</a></li>
+                    <li><a href="./assets/images/negi-trio/negi-trio-sq.png">PNG</a></li>
+                </ul>
+            </dd>
+            <dt>NAGANEGI</dt>
+            <dd>
+                <ul class="inline">
+                    <li><a href="./assets/images/negi-trio/naganegi.jpg">JPEG</a></li>
+                    <li><a href="./assets/images/negi-trio/naganegi.png">PNG</a></li>
+                </ul>
+            </dd>
+            <dt>YAKINEGI</dt>
+            <dd>
+                <ul class="inline">
+                    <li><a href="./assets/images/negi-trio/yakinegi.jpg">JPEG</a></li>
+                    <li><a href="./assets/images/negi-trio/yakinegi.png">PNG</a></li>
+                </ul>
+            </dd>
+            <dt>SUKEBONEGI</dt>
+            <dd>
+                <ul class="inline">
+                    <li><a href="./assets/images/negi-trio/sukebonegi.jpg">JPEG</a></li>
+                    <li><a href="./assets/images/negi-trio/sukebonegi.png">PNG</a></li>
+                </ul>
+            </dd>
+        </dl>
 
 
         <h2>三方山</h2>
@@ -230,20 +267,16 @@
         <h3 id="xr-sanbouyama">XR 三方山プロジェクト</h3>
         <p>XR 三方山プロジェクトは、三方山をXR（VR/AR/MR）空間に再現するプロジェクトです。</p>
 
+        <!--
         <h4>三方山周辺の3Dモデル</h4>
         <p>国土交通省のPLATEAU建物モデルと国土地理院のDEM（数値標高モデル）を用いて、三方山周辺を3Dモデル化してみました。</p>
-        <!-- ライブラリ読み込み -->
-        <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.3.0/model-viewer.min.js">
-        </script>
-
-        <!-- 3Dモデル表示 -->
         <model-viewer src="./assets/models/sanbouyama/sanbouyama.glb" alt="3D model" camera-controls auto-rotate>
         </model-viewer>
-
         <p>
             出典：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院</a>、
             <a href="https://www.mlit.go.jp/plateau/" target="_blank" rel="noopener">3D都市モデル（国土交通省）</a>
         </p>
+        -->
 
         <h4>XR 三方山</h4>
         <figure>
@@ -257,6 +290,7 @@
             <li><a href="https://www.roblox.com/ja/games/71921737581560/XR">XR
                     三方山 Experience</a></li>
         </ul>
+
 
         <h3>三方山シンボル</h3>
         <p>三方山をイメージして作成したシンボルです。</p>
@@ -273,6 +307,7 @@
             </dd>
         </dl>
 
+        <!--
         <h3>三方山・かたひがしロゴ</h3>
         <p>
             三方山シンボルと「かたひがし」の文字を組み合わせた使用例です。<br>
@@ -309,6 +344,7 @@
                 </ul>
             </dd>
         </dl>
+        -->
 
         <h3>三方山の位置</h3>
         <iframe title="三方山の位置"
